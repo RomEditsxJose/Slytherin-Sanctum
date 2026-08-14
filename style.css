@@ -1,0 +1,630 @@
+@charset "utf-8";
+/* CSS Document */
+*{
+	margin:0;
+	padding:0;
+	box-sizing: border-box;
+	font-size:16px;
+}
+
+img,
+iframe{
+	max-width: 100%;
+	height: auto;
+/* so that aspect ratio is kept even if height is declared in markup */
+	border: 0;
+/* this stops a border if the image is inside a link */	
+}
+
+body {
+font-family: arial, sans-serif;
+}
+
+body {
+	background-color: black;
+}
+header {
+	background-color: black;
+}
+
+header, footer {
+	text-align: center;
+}
+
+h1 {
+	font-size:60px;
+	color: black;
+	text-transform: uppercase;
+	text-align: center;
+    text-shadow: 0px 10px 30px black;
+}
+h2 {
+
+	font-size: 30px;
+	font-family: 'Lato', sans-serif;
+	text-transform: uppercase;
+	text-align: center;
+    text-shadow: 0px 10px 30px darkgreen;
+
+}
+h1,h2,p,li {
+	padding-bottom: 1em;
+	
+}
+
+.item {
+	background-color: black;
+	padding:1%;
+	margin:1%;
+	margin-bottom: 20px;
+	margin-top: 20px;
+	border-radius: 10px;
+}
+main {
+	max-width: 1000px;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+.item li {
+	margin-left: 25px;
+}
+blockquote {
+	text-transform: uppercase;
+	font-style: italic;
+}
+
+nav {
+text-align: center;
+}
+nav li {
+display: inline-block;
+}
+/* nav li a, or nav a ?? */ 
+nav a {
+background: darkgreen;
+color: silver;
+padding: 5px; 
+text-decoration: overline, underline; 
+border-radius: 5px;
+}
+nav a:hover {
+background: darkgrey;
+}
+
+body {
+background-color: dark;
+background-image: url(BG.jpg); 
+background-repeat: no-repeat; 
+background-size: cover;
+}
+
+article {
+    background-image: url("Maybe.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+
+    color: black;
+	padding: 20px; }
+
+body {
+    background-image: url("cool.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+header {
+    background-image: url("Greybackground.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+
+    height: 200px;
+    color: white;
+
+    text-align: center;
+    padding-top: 50px;
+}
+
+h2{
+font-family: 'Kaushan Script', cursive;
+  font-weight: 5;
+  font-style: normal;
+}
+
+
+h1{
+font-family: 'Jim Nightshade', cursive;
+  font-weight: 100;
+  font-style: normal;
+}
+.slider {
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+    position: relative;
+    margin-top: 50px;
+}
+
+.slider img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: opacity 0.5s ease-in-out;
+}
+
+.flag-container {
+    width: 100%;
+    max-width: 650px;     /* ← Change this number */
+    margin: 40px auto;
+    perspective: 1200px;
+    overflow: hidden;
+}
+
+.waving-flag {
+    width: 100%;
+    display: block;
+    border-radius: 8px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.65);
+    
+    animation: flag-wave 7s ease-in-out infinite;
+    transform-origin: top center;
+}
+
+@keyframes flag-wave {
+    0%, 100% { 
+        transform: skewX(6deg) rotateX(8deg); 
+    }
+    50% { 
+        transform: skewX(-6deg) rotateX(-8deg); 
+    }
+}
+
+/* =============== BOOK SLIDER =============== */
+.book-slider {
+    position: relative;
+    width: 900px;
+    height: 380px;           /* Adjust based on your image height */
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.7);
+    float: centre;
+    margin: 10px 0 20px 30px;
+}
+
+.slides {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+.slide {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    transition: all 1.2s ease-in-out;
+    border-radius: 12px;
+}
+
+.slide.active {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+/* Optional: Add left/right arrows */
+.slider-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0,0,0,0.6);
+    color: white;
+    border: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    cursor: pointer;
+    z-index: 10;
+}
+
+.slider-btn.left  { left: 10px; }
+.slider-btn.right { right: 10px; }
+
+/* =============== IMPROVED QUOTE + FLAG SECTION =============== */
+.quote-section {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 60px 40px;
+    background: linear-gradient(135deg, #0a1f14, #04140d);
+    border-top: 1px solid #10b981;
+    border-bottom: 1px solid #10b981;
+    flex-wrap: wrap;
+}
+
+.quote-box {
+    flex: 1;
+    min-width: 300px;
+}
+
+.quote-box h2 {
+    color: #34d399;
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+    font-family: 'Playfair Display', serif;
+}
+
+.quote-text {
+    font-size: 1.35rem;
+    line-height: 1.5;
+    color: #d1d5db;
+    font-style: italic;
+}
+
+/* Flag Improvements */
+.flag-wrapper {
+    flex: 0 0 320px;           /* Controls width */
+    display: flex;
+    justify-content: center;
+}
+
+.slytherin-flag {
+    width: 100%;
+    max-width: 320px;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.75),
+                0 0 0 8px rgba(16, 185, 129, 0.15);
+    transition: transform 0.4s ease;
+    border: 3px solid #0f3d2a;
+}
+
+.slytherin-flag:hover {
+    transform: scale(1.05) rotate(2deg);
+}
+
+/* Responsive - stacks on mobile */
+@media (max-width: 768px) {
+    .quote-section {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+    
+    .flag-wrapper {
+        flex: 0 0 280px;
+    }
+}
+
+/* =============== COOL SLYTHERIN NAVIGATION =============== */
+.slytherin-nav {
+    background: rgba(4, 20, 13, 0.98);
+    backdrop-filter: blur(12px);
+    padding: 18px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 3px solid #10b981;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.7);
+    width: 100%;                    /* Make sure it's full width */
+}
+
+.slytherin-nav ul {
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    list-style: none;
+    margin: 0 auto;
+    padding: 0;
+    max-width: 1100px;           /* Prevents it from stretching too wide */
+}
+
+.nav-link {
+    color: #d1d5db;
+    text-decoration: none;
+    padding: 12px 28px;
+    font-weight: 600;
+    font-size: 1.05rem;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    border-radius: 8px;
+    transition: all 0.4s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Hover & Active Effects */
+.nav-link:hover,
+.nav-link.active {
+    color: white;
+    background: linear-gradient(135deg, #10b981, #34d399);
+    box-shadow: 0 0 20px rgba(16, 185, 129, 0.6);
+    transform: translateY(-3px);
+}
+
+/* Cool underline animation */
+.nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 3px;
+    background: #a1a1aa;
+    transition: width 0.4s ease;
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+    width: 100%;
+    background: white;
+}
+
+/* Optional: Add subtle snake icon or glow */
+.nav-link::before {
+    content: '🐍';
+    opacity: 0;
+    margin-right: 6px;
+    transition: all 0.4s ease;
+}
+
+.nav-link:hover::before {
+    opacity: 0.7;
+}
+
+.slider {
+  overflow: hidden;
+  width: 100%;
+  height: 200px;
+}
+
+.slide-track {
+  display: flex;
+  width: calc(250px * 8); /* image width × number of images */
+  animation: scroll 3s linear infinite;
+    
+}
+
+.slide-track img {
+  width: 1000px;
+  height: 200px;
+  object-fit: fill;
+}
+    
+@keyframes scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+.slider {
+  margin-bottom: 0.00005px;
+
+}
+
+/* Main Slider Container */
+.slider {
+    background: #0a1f0a; /* Very dark green/black */
+    border: 4px solid #4a7043;
+    box-shadow: 
+        0 0 30px rgba(0, 255, 100, 0.15), 
+        inset 0 0 60px rgba(0, 0, 0, 0.8);
+    border-radius: 8px;
+    overflow: hidden;
+    position: relative;
+}
+
+/* Add subtle stone/serpent texture */
+.slider::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: 
+        linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+        url('https://i.imgur.com/your-stone-texture.jpg'); /* find a dark stone texture */
+    background-size: cover;
+    opacity: 0.4;
+    pointer-events: none;
+}
+
+
+.slide1 {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    transition: all 1.2s ease-in-out;
+    border-radius: 12px;
+}
+
+.slide1.active {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+/* Optional: Add left/right arrows */
+.slider1-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0,0,0,0.6);
+    color: white;
+    border: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    cursor: pointer;
+    z-index: 10;
+}
+
+.slider-btn.left  { left: 10px; }
+.slider-btn.right { right: 10px; }
+
+.clothing {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5em;
+  justify-content: center;
+  padding: 2em;
+}
+
+.clothing-card {
+  flex: 1 1 250px;
+  max-width: 300px;
+  background: white;
+  border: 2px solid #c8e6c9;
+  border-radius: 10px;
+  padding: 1em;
+  text-align: center;
+  transition: transform 0.2s;
+}
+
+.clothing-card:hover {
+  transform: scale(1.03);
+}
+
+.clothing-card img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+
+.clothing-card h2 {
+  color: #388e3c;
+  margin: 0.5em 0;
+}
+
+.clothing-card p {
+  font-size: 1em;
+  line-height: 1.4;
+}
+
+section {
+background-color: silver;
+background-image: url(snakes.png); 
+background-repeat: no-repeat; 
+background-size: cover;
+}
+
+/* ============================================
+   DIAGON ALLEY PAGE ONLY (dark & gloomy theme)
+   Only works when <body class="diagon-page">
+============================================ */
+
+.diagon-page {
+  background-color: #050a07 !important;
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.85)),
+    url("cool.jpg") !important;
+  color: #c8d0c8;
+}
+
+.diagon-page header {
+  background-image:
+    linear-gradient(rgba(2, 8, 5, 0.92), rgba(2, 8, 5, 0.88)),
+    url("Greybackground.jpg") !important;
+  border-bottom: 3px solid #0f3d2a;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.9);
+}
+
+.diagon-page h1 {
+  color: #e8f0e8 !important;
+  text-shadow:
+    0 0 12px rgba(16, 185, 129, 0.45),
+    0 4px 18px rgba(0, 0, 0, 0.95) !important;
+}
+
+.diagon-page h2 {
+  color: #34d399 !important;
+  text-shadow: 0 0 18px rgba(16, 185, 129, 0.35) !important;
+}
+
+.diagon-page .item {
+  background: rgba(6, 14, 10, 0.92) !important;
+  border: 1px solid #1a3a28;
+  box-shadow:
+    0 10px 40px rgba(0, 0, 0, 0.8),
+    inset 0 0 60px rgba(0, 20, 10, 0.4);
+}
+
+.diagon-page article {
+  background-image:
+    linear-gradient(rgba(4, 12, 8, 0.88), rgba(4, 12, 8, 0.92)),
+    url("Maybe.jpg") !important;
+  color: #c8d0c8;
+}
+
+.diagon-page .slytherin-nav {
+  background: rgba(3, 12, 8, 0.97) !important;
+  border-bottom: 2px solid #0f3d2a;
+}
+
+.diagon-page .nav-link {
+  color: #a3b8a3 !important;
+}
+
+.diagon-page .nav-link:hover,
+.diagon-page .nav-link.active {
+  color: #ecfdf5 !important;
+  background: linear-gradient(135deg, #064e3b, #065f46) !important;
+  border-color: #10b981;
+  box-shadow: 0 0 22px rgba(16, 185, 129, 0.4);
+}
+
+.diagon-page .clothing-card {
+  background: linear-gradient(160deg, #0a1610 0%, #06100b 100%) !important;
+  border: 1px solid #1f3d2c !important;
+  color: #a8b8a8;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.7);
+}
+
+.diagon-page .clothing-card:hover {
+  border-color: #10b981 !important;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.85), 0 0 25px rgba(16, 185, 129, 0.25);
+}
+
+.diagon-page .clothing-card h2 {
+  color: #34d399 !important;
+}
+
+.diagon-page .clothing-card p {
+  color: #a8b8a8 !important;
+}
+
+.diagon-page .quote-section {
+  background: linear-gradient(145deg, #040d09, #020805) !important;
+  border-top: 1px solid #0f3d2a;
+  border-bottom: 1px solid #0f3d2a;
+}
+
+.diagon-page .quote-box h2 {
+  color: #34d399 !important;
+}
+
+.diagon-page .quote-text {
+  color: #b0c0b0 !important;
+}
+
+.diagon-page .slytherin-flag {
+  border: 3px solid #0f3d2a;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.85), 0 0 0 6px rgba(16, 185, 129, 0.12);
+}
+
+.diagon-page blockquote {
+  color: #a3b8a3 !important;
+  border-left: 4px solid #0f3d2a;
+}
+
+.diagon-page footer {
+  background: #020805 !important;
+  color: #5a6b5a !important;
+  border-top: 2px solid #0f3d2a;
+}
+
+.diagon-page .district-intro {
+  color: #a8b8a8;
+}

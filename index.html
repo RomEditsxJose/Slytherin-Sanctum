@@ -1,0 +1,159 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+    <title>Slytherin Webpage</title>
+	<link href="style.css" rel="stylesheet" type="text/css">
+	<meta name="viewport" content="width=device-width, intial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kaushan+Script&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Jim+Nightshade&display=swap" rel="stylesheet">
+</head>
+	<img src="Snake Logo.png" alt="image of text" style="float: left; margin-left: -100px;" width="400">
+<body>
+	<header>
+<h1>SLYTHERIN SANCTUM&nbsp;</h1>
+ <nav>
+  <nav class="slytherin-nav">
+    <ul>
+        <li><a href="index.html" class="nav-link active">Home</a></li>
+        <li><a href="trending.html" class="nav-link">Trending</a></li>
+        <li><a href="clothing.html" class="nav-link">Clothing</a></li>
+        <li><a href="diagon.html" class="nav-link">Diagon Alley</a></li>
+		<a href="https://www.harrypotter.com/" target="_blank" class="nav-link">FIND HOUSE</a>
+    </ul>
+</nav>
+ </nav>
+</header>
+<main>
+<!--main content goes here-->
+<article class="item"> 
+	<div class="flag-container">
+    <img src="images30.png" 
+         alt="Slytherin Flags" 
+         class="waving-flag">
+</div> 
+
+<h1>🐍COMMONROOM 🐍&nbsp;</h1> 
+<h2>What we do</h2> <div class="book-slider">
+    <div class="slides">
+        <!-- First Image (Current Book) -->
+        <img src="lukewarm.jpg" 
+             alt="Slytherin Book" 
+             class="slide active">
+        
+        <!-- Add more images here -->
+        <img src="cloth.jpg" 
+             alt="Second Image" 
+             class="slide">
+             
+        <img src="bang.jpg" 
+             alt="Third Image" 
+             class="slide">
+    </div>
+</div>
+<p>Welcome to the Slytherin District.</p> 
+<p>We sell a variety of Slytherin clothing based on your interests.&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p>Our range contains various clothing such as, clothing, shoes, scarfs and many more!&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</p>
+  </article>
+<article class="item">
+<h2>Some of our clients</h2>
+<ul>
+<li>Draco Malfoy&nbsp;</li>
+<li>Severus Snape&nbsp;&nbsp;</li>
+<li>Voldemort&nbsp;</li>
+	</ul>
+</article>
+<div class="quote-section">
+    <div class="quote-box">
+        <h2>OUR FAVOURITE QUOTE</h2>
+        <p class="quote-text">
+            YOU NEED A LITTLE BIT OF INSANITY TO DO GREAT THINGS - HENRY ROLLINS
+        </p>
+		<p class="quote-text"> 
+			------------------------ ABOUT US -----------------------
+					</p>
+		<p class="quote-text"> 
+			This company was founded by three very snatched people ( or as people called them the three musketeers ).These were a dragon named Johnathen, a vampire named Thomas and a phoenix named Joseph. The company was founded in Diddy's cave  when these three brave people set out to change the fashion world forever ( not before breaking out of Diddy's cave ). Afterwards Johonthen would turn into a Basilisk, Thomas turned into a really hot guy and Joseph rose out of the ashes as a newly born phoenix. They started the company by first earring with the 6.7 nebula or as other people call it chatGPT, As we needed investors. So we dined in AIs mansion and Jonanthen even sniffed AIs toes and we got the deal. Our company was started. But you're asking us how we got here today.. Well… we were born at a very young age and then we founded a company which you're probably wondering how we got here today. Well it was sheer determination, luck, a collaboration with Ferrari but we were humble so we decided to collaborate with Lamborghini. 
+		</p>
+		<a href="mailto:slytherin@gmail.com?subject=Hello&body=I want to know more">Email Us</a>
+    </div>
+    
+    <div class="flag-wrapper">
+        <img src="S Flag.png" 
+             alt="House of Slytherin Flag" 
+             class="slytherin-flag">
+    </div>
+</div>
+<article class="item">	
+<h2>OUR MOTTO</h2>
+<blockquote>SLYTHERIN WILL HELP YOU ON YOUR WAY <br>
+  TO GREATNESS&nbsp;</blockquote>
+	
+  </article>
+ 
+</main>
+	<footer>
+	  <p>© Copyright 2026. My Awesome Company</p>
+</footer>
+</body>
+</html>
+
+<div class="slider">
+    <img id="slide" src="images/pic1.jpg" alt="slider image">
+</div>
+<script>
+const images = [
+   "Train.jpg",
+   "castle.jpg",
+   "hogwarts.jpg"
+];
+
+
+let index = 0;
+const slide = document.getElementById("slide");
+
+setInterval(() => {
+
+    slide.style.opacity = 0;
+
+    setTimeout(() => {
+
+        index++;
+
+        if(index >= images.length){
+            index = 0;
+        }
+
+        slide.src = images[index];
+
+        slide.style.opacity = 1;
+
+    }, 500);
+
+}, 3000);
+</script>
+
+<script>
+    let currentSlide = 0;
+    const slides = document.querySelectorAll('.slide');
+
+    function showSlide(index) {
+        slides.forEach(slide => slide.classList.remove('active'));
+        slides[index].classList.add('active');
+    }
+
+    function nextSlide() {
+        currentSlide = (currentSlide + 1) % slides.length;
+        showSlide(currentSlide);
+    }
+
+    // Auto slide every 4 seconds
+    setInterval(nextSlide, 4000);
+
+    // Optional: Manual buttons
+    // You can add buttons later if you want
+</script>
+
+

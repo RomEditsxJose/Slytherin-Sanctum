@@ -1,0 +1,200 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+    <title>Slytherin Webpage</title>
+	<link href="style.css" rel="stylesheet" type="text/css">
+	<meta name="viewport" content="width=device-width, intial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kaushan+Script&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Jim+Nightshade&display=swap" rel="stylesheet">
+</head>
+	<img src="Snake Logo.png" alt="image of text" style="float: left; margin-left: -100px;" width="400">
+<body>
+	<header>
+<h1>BEST BUY CLOTHING</h1> 
+ <nav>
+  <nav class="slytherin-nav">
+    <ul>
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="trending.html" class="nav-link">Trending</a></li>
+        <li><a href="clothing.html" class="nav-link active">Clothing</a></li>
+        <li><a href="diagon.html" class="nav-link">Diagon Alley</a></li>
+		<a href="https://www.harrypotter.com/" target="_blank" class="nav-link">FIND HOUSE</a>
+    </ul>
+</nav>
+ </nav>
+</header>
+<main>
+<!--main content goes here-->
+<article class="item"> 
+	<div class="flag-container">
+   <div class="slider">
+  <div class="slide-track">
+	 
+    <img src="One.jpg" alt="">    
+    <img src="Twenty.jpg" alt="">
+    <img src="One.jpg" alt="">    
+    <img src="Two.jpg" alt="">    
+    <img src="Twenty.jpg" alt="">
+    <img src="Two.jpg" alt="">     
+    <img src="Three.jpg" alt="">    
+    <img src="Twenty.jpg" alt="">
+    <img src="Three.jpg" alt="">    
+      
+    <!-- repeat images for smooth loop -->
+  </div>
+</div>
+</div> 
+
+<h1>🐍CLOTHING 🐍&nbsp;</h1> 
+<h2>&nbsp;</h2>
+	
+	
+<div class="book-slider">
+<div class="slides">
+
+        <!-- First Image (Current Book) -->
+	<img src="Clothing1.jpg"
+		  alt="Fifth Image" 
+          class="slide active">
+	
+        <img src="shoe.jpg" 
+             alt="Slytherin Book" 
+             class="slide active">
+        
+        <!-- Add more images here -->
+        <img src="scarfs.jpg" 
+             alt="Second Image" 
+             class="slide">
+             
+        <img src="popwand.jpg" 
+             alt="Third Image" 
+             class="slide">
+    </div>
+</div>
+
+  </article>
+<article class="item">
+<h2>BEST BUY CLOTHING</h2>
+	<section class="clothing">
+      <div class="clothing-card">
+        <img src="Sweater.png" alt="Cloth" />
+        <h2>SWEATER&nbsp;</h2>
+        <p>A Slytherin-themed sweater featuring the house’s signature green and silver colours, with a bold Slytherin crest on the front. It has a stylish, magical Hogwarts-inspired design with a comfortable, cosy feel.</p>
+      </div>
+
+      <div class="clothing-card">
+        <img src="pants.png" alt="Cloth" />
+        <h2>PAJAMAS&nbsp;</h2>
+        <p>Slytherin-themed pyjama pants featuring the house’s signature green and silver colours, with the Slytherin crest and subtle Hogwarts-inspired patterns. They have a relaxed, comfortable fit, perfect for lounging or sleeping.</p>
+      </div>
+
+      <div class="clothing-card">
+        <img src="shirt.png" alt="Cloth" />
+        <h2>T-SHIRT</h2>
+        <p>A Slytherin-themed T-shirt featuring the house’s iconic green and silver colours, with the Slytherin crest prominently displayed. It has a stylish Hogwarts-inspired design with a comfortable fit, perfect for everyday wear.</p>
+      </div>
+
+      <div class="clothing-card">
+        <img src="robe.png" alt="Cloth" />
+        <h2>ROBE&nbsp;</h2>
+        <p>Embrace pure Slytherin elegance with this premium Slytherin Robe featuring house crest and green-silver trim. Made for those with ambition, resourcefulness, and a touch of darkness.&nbsp;</p>
+      </div>
+
+      <div class="clothing-card">
+        <img src="boots.png" alt="Cloth" />
+        <h2>SHOES</h2>
+        <p>A Slytherin-themed pair of shoes featuring the house’s signature green and silver colours, with subtle Slytherin-inspired details and crest accents. They offer a stylish, comfortable design perfect for everyday wear.</p>
+      </div>
+    </section>
+<ul>
+
+	</ul>
+</article>
+<div class="quote-section">
+    <div class="quote-box">
+        <h2>OUR FAVOURITE QUOTE</h2>
+        <p class="quote-text">
+            YOU NEED A LITTLE BIT OF INSANITY TO DO GREAT THINGS - HENRY ROLLINS
+        </p>
+    </div>
+    
+    <div class="flag-wrapper">
+        <img src="S Flag.png" 
+             alt="House of Slytherin Flag" 
+             class="slytherin-flag">
+    </div>
+</div>
+<article class="item">	
+<h2>OUR MOTTO</h2>
+<blockquote>SLYTHERIN WILL HELP YOU ON YOUR WAY <br>
+  TO GREATNESS&nbsp;</blockquote>
+	
+  </article>
+ 
+</main>
+	<footer>
+	  <p>© Copyright 2026. My Awesome Company</p>
+</footer>
+</body>
+</html>
+
+<div class="slider">
+    <img id="slide" src="images/pic1.jpg" alt="slider image">
+</div>
+<script>
+const images = [
+   "Train.jpg",
+   "castle.jpg",
+   "hogwarts.jpg"
+];
+
+
+let index = 0;
+const slide = document.getElementById("slide");
+
+setInterval(() => {
+
+    slide.style.opacity = 0;
+
+    setTimeout(() => {
+
+        index++;
+
+        if(index >= images.length){
+            index = 0;
+        }
+
+        slide.src = images[index];
+
+        slide.style.opacity = 1;
+
+    }, 500);
+
+}, 3000);
+</script>
+
+<script>
+    let currentSlide = 0;
+    const slides = document.querySelectorAll('.slide');
+
+    function showSlide(index) {
+        slides.forEach(slide => slide.classList.remove('active'));
+        slides[index].classList.add('active');
+    }
+
+    function nextSlide() {
+        currentSlide = (currentSlide + 1) % slides.length;
+        showSlide(currentSlide);
+    }
+
+    // Auto slide every 4 seconds
+    setInterval(nextSlide, 4000);
+
+    // Optional: Manual buttons
+    // You can add buttons later if you want
+</script>
+
+
